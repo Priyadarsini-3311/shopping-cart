@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/Priyadarsini-3311/shopping-cart.git/static/css/main.1c6cc986.css",
+    "main.js": "/Priyadarsini-3311/shopping-cart.git/static/js/main.6bcbfa80.js",
+    "static/js/453.b1fa380c.chunk.js": "/Priyadarsini-3311/shopping-cart.git/static/js/453.b1fa380c.chunk.js",
+    "index.html": "/Priyadarsini-3311/shopping-cart.git/index.html",
+    "main.1c6cc986.css.map": "/Priyadarsini-3311/shopping-cart.git/static/css/main.1c6cc986.css.map",
+    "main.6bcbfa80.js.map": "/Priyadarsini-3311/shopping-cart.git/static/js/main.6bcbfa80.js.map",
+    "453.b1fa380c.chunk.js.map": "/Priyadarsini-3311/shopping-cart.git/static/js/453.b1fa380c.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.1c6cc986.css",
+    "static/js/main.6bcbfa80.js"
+  ]
+}
